@@ -8,7 +8,7 @@ from tol_2 import VERB_LEXICON
 def render_translation_matrix(selected_sub, selected_adj, selected_obj, selected_adv, selected_vrb, png_marker, is_negative):
     # Inject crisp Google Indic & English fonts so Tamil, Telugu, Kannada, Malayalam & English render sharply
     st.markdown(
-        """<link href="https://googleapis.com" rel="stylesheet">
+        """<link href="https://googleapis.com&family=Noto+Sans+Kannada:wght@400;700&family=Noto+Sans+Malayalam:wght@400;700&family=Noto+Sans+Tamil:wght@400;700&family=Noto+Sans+Telugu:wght@400;700&display=swap" rel="stylesheet">
         <style>
         .tol-table-wrap { width: 100%; overflow-x: auto; margin-top: 8px; margin-bottom: 14px; }
         table.tol-matrix {
